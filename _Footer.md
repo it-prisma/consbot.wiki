@@ -1,11 +1,13 @@
 # Contacts
 
+
+Sergey's contacts 
 TG: [@natalenko_sergey](https://t.me/natalenko_sergey)
 
 mail: [sergey.natalenko@mail.ru](mailto:sergey.natalenko@mail.ru)
 
 
-Contacts of Pavel
+Pavel's contacts 
 
 TG: [@polikland](https://t.me/polikland)
 
