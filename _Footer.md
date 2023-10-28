@@ -7,6 +7,6 @@ mail: [sergey.natalenko@mail.ru](mailto:sergey.natalenko@mail.ru)
 
 Contacts of Pavel
 
-TG
+TG:[@polikland](https://t.me/polikland)
 
-Mail: 
+Mail: [px199zyz@mail.ru](mailto:px199zyz@mail.ru)
